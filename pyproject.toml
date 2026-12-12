@@ -1,0 +1,15 @@
+[project]
+name = "rgthree-comfy-offline"
+description = "Offline, OOM-guarded rgthree ComfyUI custom nodes."
+version = "1.0.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/rgthree-comfy-offline"
+Upstream = "https://github.com/rgthree/rgthree-comfy"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "rgthree's ComfyUI Nodes (Offline)"
+Icon = ""

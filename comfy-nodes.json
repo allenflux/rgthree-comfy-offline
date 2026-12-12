@@ -1,0 +1,2277 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": "Any Switch (rgthree)",
+      "name": "Any Switch (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {},
+          "optional": {}
+        },
+        "input_order": {
+          "required": [],
+          "optional": []
+        },
+        "is_input_list": false,
+        "output": [
+          "*"
+        ],
+        "output_is_list": [
+          false
+        ],
+        "output_name": [
+          "*"
+        ],
+        "name": "Any Switch (rgthree)",
+        "display_name": "Any Switch (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Context (rgthree)",
+      "name": "Context (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {},
+          "optional": {
+            "base_ctx": [
+              "RGTHREE_CONTEXT"
+            ],
+            "model": [
+              "MODEL"
+            ],
+            "clip": [
+              "CLIP"
+            ],
+            "vae": [
+              "VAE"
+            ],
+            "positive": [
+              "CONDITIONING"
+            ],
+            "negative": [
+              "CONDITIONING"
+            ],
+            "latent": [
+              "LATENT"
+            ],
+            "images": [
+              "IMAGE"
+            ],
+            "seed": [
+              "INT",
+              {
+                "forceInput": true
+              }
+            ]
+          },
+          "hidden": {
+            "version": "FLOAT"
+          }
+        },
+        "input_order": {
+          "required": [],
+          "optional": [
+            "base_ctx",
+            "model",
+            "clip",
+            "vae",
+            "positive",
+            "negative",
+            "latent",
+            "images",
+            "seed"
+          ],
+          "hidden": [
+            "version"
+          ]
+        },
+        "is_input_list": false,
+        "output": [
+          "RGTHREE_CONTEXT",
+          "MODEL",
+          "CLIP",
+          "VAE",
+          "CONDITIONING",
+          "CONDITIONING",
+          "LATENT",
+          "IMAGE",
+          "INT"
+        ],
+        "output_is_list": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "output_name": [
+          "CONTEXT",
+          "MODEL",
+          "CLIP",
+          "VAE",
+          "POSITIVE",
+          "NEGATIVE",
+          "LATENT",
+          "IMAGE",
+          "SEED"
+        ],
+        "name": "Context (rgthree)",
+        "display_name": "Context (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Context Big (rgthree)",
+      "name": "Context Big (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {},
+          "optional": {
+            "base_ctx": [
+              "RGTHREE_CONTEXT"
+            ],
+            "model": [
+              "MODEL"
+            ],
+            "clip": [
+              "CLIP"
+            ],
+            "vae": [
+              "VAE"
+            ],
+            "positive": [
+              "CONDITIONING"
+            ],
+            "negative": [
+              "CONDITIONING"
+            ],
+            "latent": [
+              "LATENT"
+            ],
+            "images": [
+              "IMAGE"
+            ],
+            "seed": [
+              "INT",
+              {
+                "forceInput": true
+              }
+            ],
+            "steps": [
+              "INT",
+              {
+                "forceInput": true
+              }
+            ],
+            "step_refiner": [
+              "INT",
+              {
+                "forceInput": true
+              }
+            ],
+            "cfg": [
+              "FLOAT",
+              {
+                "forceInput": true
+              }
+            ],
+            "ckpt_name": [
+              [],
+              {
+                "forceInput": true
+              }
+            ],
+            "sampler": [
+              [
+                "euler",
+                "euler_cfg_pp",
+                "euler_ancestral",
+                "euler_ancestral_cfg_pp",
+                "heun",
+                "heunpp2",
+                "exp_heun_2_x0",
+                "exp_heun_2_x0_sde",
+                "dpm_2",
+                "dpm_2_ancestral",
+                "lms",
+                "dpm_fast",
+                "dpm_adaptive",
+                "dpmpp_2s_ancestral",
+                "dpmpp_2s_ancestral_cfg_pp",
+                "dpmpp_sde",
+                "dpmpp_sde_gpu",
+                "dpmpp_2m",
+                "dpmpp_2m_cfg_pp",
+                "dpmpp_2m_sde",
+                "dpmpp_2m_sde_gpu",
+                "dpmpp_2m_sde_heun",
+                "dpmpp_2m_sde_heun_gpu",
+                "dpmpp_3m_sde",
+                "dpmpp_3m_sde_gpu",
+                "ddpm",
+                "lcm",
+                "ipndm",
+                "ipndm_v",
+                "deis",
+                "cfgpp_ud10_ab",
+                "res_multistep",
+                "res_multistep_cfg_pp",
+                "res_multistep_ancestral",
+                "res_multistep_ancestral_cfg_pp",
+                "gradient_estimation",
+                "gradient_estimation_cfg_pp",
+                "er_sde",
+                "seeds_2",
+                "seeds_3",
+                "sa_solver",
+                "sa_solver_pece",
+                "ddim",
+                "uni_pc",
+                "uni_pc_bh2"
+              ],
+              {
+                "forceInput": true
+              }
+            ],
+            "scheduler": [
+              [
+                "simple",
+                "sgm_uniform",
+                "karras",
+                "exponential",
+                "ddim_uniform",
+                "beta",
+                "normal",
+                "linear_quadratic",
+                "kl_optimal"
+              ],
+              {
+                "forceInput": true
+              }
+            ],
+            "clip_width": [
+              "INT",
+              {
+                "forceInput": true
+              }
+            ],
+            "clip_height": [
+              "INT",
+              {
+                "forceInput": true
+              }
+            ],
+            "text_pos_g": [
+              "STRING",
+              {
+                "forceInput": true
+              }
+            ],
+            "text_pos_l": [
+              "STRING",
+              {
+                "forceInput": true
+              }
+            ],
+            "text_neg_g": [
+              "STRING",
+              {
+                "forceInput": true
+              }
+            ],
+            "text_neg_l": [
+              "STRING",
+              {
+                "forceInput": true
+              }
+            ],
+            "mask": [
+              "MASK"
+            ],
+            "control_net": [
+              "CONTROL_NET"
+            ]
+          },
+          "hidden": {}
+        },
+        "input_order": {
+          "required": [],
+          "optional": [
+            "base_ctx",
+            "model",
+            "clip",
+            "vae",
+            "positive",
+            "negative",
+            "latent",
+            "images",
+            "seed",
+            "steps",
+            "step_refiner",
+            "cfg",
+            "ckpt_name",
+            "sampler",
+            "scheduler",
+            "clip_width",
+            "clip_height",
+            "text_pos_g",
+            "text_pos_l",
+            "text_neg_g",
+            "text_neg_l",
+            "mask",
+            "control_net"
+          ],
+          "hidden": []
+        },
+        "is_input_list": false,
+        "output": [
+          "RGTHREE_CONTEXT",
+          "MODEL",
+          "CLIP",
+          "VAE",
+          "CONDITIONING",
+          "CONDITIONING",
+          "LATENT",
+          "IMAGE",
+          "INT",
+          "INT",
+          "INT",
+          "FLOAT",
+          [],
+          [
+            "euler",
+            "euler_cfg_pp",
+            "euler_ancestral",
+            "euler_ancestral_cfg_pp",
+            "heun",
+            "heunpp2",
+            "exp_heun_2_x0",
+            "exp_heun_2_x0_sde",
+            "dpm_2",
+            "dpm_2_ancestral",
+            "lms",
+            "dpm_fast",
+            "dpm_adaptive",
+            "dpmpp_2s_ancestral",
+            "dpmpp_2s_ancestral_cfg_pp",
+            "dpmpp_sde",
+            "dpmpp_sde_gpu",
+            "dpmpp_2m",
+            "dpmpp_2m_cfg_pp",
+            "dpmpp_2m_sde",
+            "dpmpp_2m_sde_gpu",
+            "dpmpp_2m_sde_heun",
+            "dpmpp_2m_sde_heun_gpu",
+            "dpmpp_3m_sde",
+            "dpmpp_3m_sde_gpu",
+            "ddpm",
+            "lcm",
+            "ipndm",
+            "ipndm_v",
+            "deis",
+            "cfgpp_ud10_ab",
+            "res_multistep",
+            "res_multistep_cfg_pp",
+            "res_multistep_ancestral",
+            "res_multistep_ancestral_cfg_pp",
+            "gradient_estimation",
+            "gradient_estimation_cfg_pp",
+            "er_sde",
+            "seeds_2",
+            "seeds_3",
+            "sa_solver",
+            "sa_solver_pece",
+            "ddim",
+            "uni_pc",
+            "uni_pc_bh2"
+          ],
+          [
+            "simple",
+            "sgm_uniform",
+            "karras",
+            "exponential",
+            "ddim_uniform",
+            "beta",
+            "normal",
+            "linear_quadratic",
+            "kl_optimal"
+          ],
+          "INT",
+          "INT",
+          "STRING",
+          "STRING",
+          "STRING",
+          "STRING",
+          "MASK",
+          "CONTROL_NET"
+        ],
+        "output_is_list": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "output_name": [
+          "CONTEXT",
+          "MODEL",
+          "CLIP",
+          "VAE",
+          "POSITIVE",
+          "NEGATIVE",
+          "LATENT",
+          "IMAGE",
+          "SEED",
+          "STEPS",
+          "STEP_REFINER",
+          "CFG",
+          "CKPT_NAME",
+          "SAMPLER",
+          "SCHEDULER",
+          "CLIP_WIDTH",
+          "CLIP_HEIGHT",
+          "TEXT_POS_G",
+          "TEXT_POS_L",
+          "TEXT_NEG_G",
+          "TEXT_NEG_L",
+          "MASK",
+          "CONTROL_NET"
+        ],
+        "name": "Context Big (rgthree)",
+        "display_name": "Context Big (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Context Merge (rgthree)",
+      "name": "Context Merge (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {},
+          "optional": {}
+        },
+        "input_order": {
+          "required": [],
+          "optional": []
+        },
+        "is_input_list": false,
+        "output": [
+          "RGTHREE_CONTEXT",
+          "MODEL",
+          "CLIP",
+          "VAE",
+          "CONDITIONING",
+          "CONDITIONING",
+          "LATENT",
+          "IMAGE",
+          "INT"
+        ],
+        "output_is_list": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "output_name": [
+          "CONTEXT",
+          "MODEL",
+          "CLIP",
+          "VAE",
+          "POSITIVE",
+          "NEGATIVE",
+          "LATENT",
+          "IMAGE",
+          "SEED"
+        ],
+        "name": "Context Merge (rgthree)",
+        "display_name": "Context Merge (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Context Merge Big (rgthree)",
+      "name": "Context Merge Big (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {},
+          "optional": {}
+        },
+        "input_order": {
+          "required": [],
+          "optional": []
+        },
+        "is_input_list": false,
+        "output": [
+          "RGTHREE_CONTEXT",
+          "MODEL",
+          "CLIP",
+          "VAE",
+          "CONDITIONING",
+          "CONDITIONING",
+          "LATENT",
+          "IMAGE",
+          "INT",
+          "INT",
+          "INT",
+          "FLOAT",
+          [],
+          [
+            "euler",
+            "euler_cfg_pp",
+            "euler_ancestral",
+            "euler_ancestral_cfg_pp",
+            "heun",
+            "heunpp2",
+            "exp_heun_2_x0",
+            "exp_heun_2_x0_sde",
+            "dpm_2",
+            "dpm_2_ancestral",
+            "lms",
+            "dpm_fast",
+            "dpm_adaptive",
+            "dpmpp_2s_ancestral",
+            "dpmpp_2s_ancestral_cfg_pp",
+            "dpmpp_sde",
+            "dpmpp_sde_gpu",
+            "dpmpp_2m",
+            "dpmpp_2m_cfg_pp",
+            "dpmpp_2m_sde",
+            "dpmpp_2m_sde_gpu",
+            "dpmpp_2m_sde_heun",
+            "dpmpp_2m_sde_heun_gpu",
+            "dpmpp_3m_sde",
+            "dpmpp_3m_sde_gpu",
+            "ddpm",
+            "lcm",
+            "ipndm",
+            "ipndm_v",
+            "deis",
+            "cfgpp_ud10_ab",
+            "res_multistep",
+            "res_multistep_cfg_pp",
+            "res_multistep_ancestral",
+            "res_multistep_ancestral_cfg_pp",
+            "gradient_estimation",
+            "gradient_estimation_cfg_pp",
+            "er_sde",
+            "seeds_2",
+            "seeds_3",
+            "sa_solver",
+            "sa_solver_pece",
+            "ddim",
+            "uni_pc",
+            "uni_pc_bh2"
+          ],
+          [
+            "simple",
+            "sgm_uniform",
+            "karras",
+            "exponential",
+            "ddim_uniform",
+            "beta",
+            "normal",
+            "linear_quadratic",
+            "kl_optimal"
+          ],
+          "INT",
+          "INT",
+          "STRING",
+          "STRING",
+          "STRING",
+          "STRING",
+          "MASK",
+          "CONTROL_NET"
+        ],
+        "output_is_list": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "output_name": [
+          "CONTEXT",
+          "MODEL",
+          "CLIP",
+          "VAE",
+          "POSITIVE",
+          "NEGATIVE",
+          "LATENT",
+          "IMAGE",
+          "SEED",
+          "STEPS",
+          "STEP_REFINER",
+          "CFG",
+          "CKPT_NAME",
+          "SAMPLER",
+          "SCHEDULER",
+          "CLIP_WIDTH",
+          "CLIP_HEIGHT",
+          "TEXT_POS_G",
+          "TEXT_POS_L",
+          "TEXT_NEG_G",
+          "TEXT_NEG_L",
+          "MASK",
+          "CONTROL_NET"
+        ],
+        "name": "Context Merge Big (rgthree)",
+        "display_name": "Context Merge Big (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Context Switch (rgthree)",
+      "name": "Context Switch (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {},
+          "optional": {}
+        },
+        "input_order": {
+          "required": [],
+          "optional": []
+        },
+        "is_input_list": false,
+        "output": [
+          "RGTHREE_CONTEXT",
+          "MODEL",
+          "CLIP",
+          "VAE",
+          "CONDITIONING",
+          "CONDITIONING",
+          "LATENT",
+          "IMAGE",
+          "INT"
+        ],
+        "output_is_list": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "output_name": [
+          "CONTEXT",
+          "MODEL",
+          "CLIP",
+          "VAE",
+          "POSITIVE",
+          "NEGATIVE",
+          "LATENT",
+          "IMAGE",
+          "SEED"
+        ],
+        "name": "Context Switch (rgthree)",
+        "display_name": "Context Switch (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Context Switch Big (rgthree)",
+      "name": "Context Switch Big (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {},
+          "optional": {}
+        },
+        "input_order": {
+          "required": [],
+          "optional": []
+        },
+        "is_input_list": false,
+        "output": [
+          "RGTHREE_CONTEXT",
+          "MODEL",
+          "CLIP",
+          "VAE",
+          "CONDITIONING",
+          "CONDITIONING",
+          "LATENT",
+          "IMAGE",
+          "INT",
+          "INT",
+          "INT",
+          "FLOAT",
+          [],
+          [
+            "euler",
+            "euler_cfg_pp",
+            "euler_ancestral",
+            "euler_ancestral_cfg_pp",
+            "heun",
+            "heunpp2",
+            "exp_heun_2_x0",
+            "exp_heun_2_x0_sde",
+            "dpm_2",
+            "dpm_2_ancestral",
+            "lms",
+            "dpm_fast",
+            "dpm_adaptive",
+            "dpmpp_2s_ancestral",
+            "dpmpp_2s_ancestral_cfg_pp",
+            "dpmpp_sde",
+            "dpmpp_sde_gpu",
+            "dpmpp_2m",
+            "dpmpp_2m_cfg_pp",
+            "dpmpp_2m_sde",
+            "dpmpp_2m_sde_gpu",
+            "dpmpp_2m_sde_heun",
+            "dpmpp_2m_sde_heun_gpu",
+            "dpmpp_3m_sde",
+            "dpmpp_3m_sde_gpu",
+            "ddpm",
+            "lcm",
+            "ipndm",
+            "ipndm_v",
+            "deis",
+            "cfgpp_ud10_ab",
+            "res_multistep",
+            "res_multistep_cfg_pp",
+            "res_multistep_ancestral",
+            "res_multistep_ancestral_cfg_pp",
+            "gradient_estimation",
+            "gradient_estimation_cfg_pp",
+            "er_sde",
+            "seeds_2",
+            "seeds_3",
+            "sa_solver",
+            "sa_solver_pece",
+            "ddim",
+            "uni_pc",
+            "uni_pc_bh2"
+          ],
+          [
+            "simple",
+            "sgm_uniform",
+            "karras",
+            "exponential",
+            "ddim_uniform",
+            "beta",
+            "normal",
+            "linear_quadratic",
+            "kl_optimal"
+          ],
+          "INT",
+          "INT",
+          "STRING",
+          "STRING",
+          "STRING",
+          "STRING",
+          "MASK",
+          "CONTROL_NET"
+        ],
+        "output_is_list": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "output_name": [
+          "CONTEXT",
+          "MODEL",
+          "CLIP",
+          "VAE",
+          "POSITIVE",
+          "NEGATIVE",
+          "LATENT",
+          "IMAGE",
+          "SEED",
+          "STEPS",
+          "STEP_REFINER",
+          "CFG",
+          "CKPT_NAME",
+          "SAMPLER",
+          "SCHEDULER",
+          "CLIP_WIDTH",
+          "CLIP_HEIGHT",
+          "TEXT_POS_G",
+          "TEXT_POS_L",
+          "TEXT_NEG_G",
+          "TEXT_NEG_L",
+          "MASK",
+          "CONTROL_NET"
+        ],
+        "name": "Context Switch Big (rgthree)",
+        "display_name": "Context Switch Big (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Display Any (rgthree)",
+      "name": "Display Any (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {
+            "source": [
+              "*",
+              {}
+            ]
+          },
+          "hidden": {
+            "unique_id": "UNIQUE_ID",
+            "extra_pnginfo": "EXTRA_PNGINFO"
+          }
+        },
+        "input_order": {
+          "required": [
+            "source"
+          ],
+          "hidden": [
+            "unique_id",
+            "extra_pnginfo"
+          ]
+        },
+        "is_input_list": false,
+        "output": [],
+        "output_is_list": [],
+        "output_name": [],
+        "name": "Display Any (rgthree)",
+        "display_name": "Display Any (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": true,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Display Int (rgthree)",
+      "name": "Display Int (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {
+            "input": [
+              "INT",
+              {
+                "forceInput": true
+              }
+            ]
+          }
+        },
+        "input_order": {
+          "required": [
+            "input"
+          ]
+        },
+        "is_input_list": false,
+        "output": [],
+        "output_is_list": [],
+        "output_name": [],
+        "name": "Display Int (rgthree)",
+        "display_name": "Display Int (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": true,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Image Comparer (rgthree)",
+      "name": "Image Comparer (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {},
+          "optional": {
+            "image_a": [
+              "IMAGE"
+            ],
+            "image_b": [
+              "IMAGE"
+            ]
+          },
+          "hidden": {
+            "prompt": "PROMPT",
+            "extra_pnginfo": "EXTRA_PNGINFO"
+          }
+        },
+        "input_order": {
+          "required": [],
+          "optional": [
+            "image_a",
+            "image_b"
+          ],
+          "hidden": [
+            "prompt",
+            "extra_pnginfo"
+          ]
+        },
+        "is_input_list": false,
+        "output": [
+          "IMAGE"
+        ],
+        "output_is_list": [
+          false
+        ],
+        "output_name": [
+          "images"
+        ],
+        "name": "Image Comparer (rgthree)",
+        "display_name": "Image Comparer (rgthree)",
+        "description": "Compares two images with a hover slider, or click from properties.",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": true,
+        "has_intermediate_output": false,
+        "search_aliases": [
+          "preview",
+          "preview image",
+          "show image",
+          "view image",
+          "display image",
+          "image viewer"
+        ],
+        "essentials_category": "Basics"
+      }
+    },
+    {
+      "id": "Image Inset Crop (rgthree)",
+      "name": "Image Inset Crop (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {
+            "image": [
+              "IMAGE"
+            ],
+            "measurement": [
+              [
+                "Pixels",
+                "Percentage"
+              ]
+            ],
+            "left": [
+              "INT",
+              {
+                "default": 0,
+                "min": 0,
+                "max": 16384,
+                "step": 8
+              }
+            ],
+            "right": [
+              "INT",
+              {
+                "default": 0,
+                "min": 0,
+                "max": 16384,
+                "step": 8
+              }
+            ],
+            "top": [
+              "INT",
+              {
+                "default": 0,
+                "min": 0,
+                "max": 16384,
+                "step": 8
+              }
+            ],
+            "bottom": [
+              "INT",
+              {
+                "default": 0,
+                "min": 0,
+                "max": 16384,
+                "step": 8
+              }
+            ]
+          }
+        },
+        "input_order": {
+          "required": [
+            "image",
+            "measurement",
+            "left",
+            "right",
+            "top",
+            "bottom"
+          ]
+        },
+        "is_input_list": false,
+        "output": [
+          "IMAGE"
+        ],
+        "output_is_list": [
+          false
+        ],
+        "output_name": [
+          "IMAGE"
+        ],
+        "name": "Image Inset Crop (rgthree)",
+        "display_name": "Image Inset Crop (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Image Resize (rgthree)",
+      "name": "Image Resize (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {
+            "image": [
+              "IMAGE"
+            ],
+            "measurement": [
+              [
+                "pixels",
+                "percentage"
+              ]
+            ],
+            "width": [
+              "INT",
+              {
+                "default": 0,
+                "min": 0,
+                "max": 16384,
+                "step": 1,
+                "tooltip": "The width of the desired resize. A pixel value if measurement is 'pixels' or a 100% scale percentage value if measurement is 'percentage'. Passing '0' will calculate the dimension based on the height."
+              }
+            ],
+            "height": [
+              "INT",
+              {
+                "default": 0,
+                "min": 0,
+                "max": 16384,
+                "step": 1
+              }
+            ],
+            "fit": [
+              [
+                "crop",
+                "pad",
+                "contain"
+              ],
+              {
+                "tooltip": "'crop' resizes so the image covers the desired width and height, and center-crops the excess, returning exactly the desired width and height.\n'pad' resizes so the image fits inside the desired width and height, and fills the empty space returning exactly the desired width and height.\n'contain' resizes so the image fits inside the desired width and height, and returns the image with it's new size, with one side liekly smaller than the desired.\n\nNote, if either width or height is '0', the effective fit is 'contain'."
+              }
+            ],
+            "method": [
+              [
+                "nearest-exact",
+                "bilinear",
+                "area",
+                "bicubic",
+                "lanczos"
+              ]
+            ]
+          }
+        },
+        "input_order": {
+          "required": [
+            "image",
+            "measurement",
+            "width",
+            "height",
+            "fit",
+            "method"
+          ]
+        },
+        "is_input_list": false,
+        "output": [
+          "IMAGE",
+          "INT",
+          "INT"
+        ],
+        "output_is_list": [
+          false,
+          false,
+          false
+        ],
+        "output_name": [
+          "IMAGE",
+          "WIDTH",
+          "HEIGHT"
+        ],
+        "name": "Image Resize (rgthree)",
+        "display_name": "Image Resize (rgthree)",
+        "description": "Resize the image.",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Image or Latent Size (rgthree)",
+      "name": "Image or Latent Size (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {},
+          "optional": {}
+        },
+        "input_order": {
+          "required": [],
+          "optional": []
+        },
+        "is_input_list": false,
+        "output": [
+          "INT",
+          "INT"
+        ],
+        "output_is_list": [
+          false,
+          false
+        ],
+        "output_name": [
+          "WIDTH",
+          "HEIGHT"
+        ],
+        "name": "Image or Latent Size (rgthree)",
+        "display_name": "Image or Latent Size (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "KSampler Config (rgthree)",
+      "name": "KSampler Config (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {
+            "steps_total": [
+              "INT",
+              {
+                "default": 30,
+                "min": 1,
+                "max": 16384,
+                "step": 1
+              }
+            ],
+            "refiner_step": [
+              "INT",
+              {
+                "default": 24,
+                "min": 1,
+                "max": 16384,
+                "step": 1
+              }
+            ],
+            "cfg": [
+              "FLOAT",
+              {
+                "default": 8.0,
+                "min": 0.0,
+                "max": 100.0,
+                "step": 0.5
+              }
+            ],
+            "sampler_name": [
+              [
+                "euler",
+                "euler_cfg_pp",
+                "euler_ancestral",
+                "euler_ancestral_cfg_pp",
+                "heun",
+                "heunpp2",
+                "exp_heun_2_x0",
+                "exp_heun_2_x0_sde",
+                "dpm_2",
+                "dpm_2_ancestral",
+                "lms",
+                "dpm_fast",
+                "dpm_adaptive",
+                "dpmpp_2s_ancestral",
+                "dpmpp_2s_ancestral_cfg_pp",
+                "dpmpp_sde",
+                "dpmpp_sde_gpu",
+                "dpmpp_2m",
+                "dpmpp_2m_cfg_pp",
+                "dpmpp_2m_sde",
+                "dpmpp_2m_sde_gpu",
+                "dpmpp_2m_sde_heun",
+                "dpmpp_2m_sde_heun_gpu",
+                "dpmpp_3m_sde",
+                "dpmpp_3m_sde_gpu",
+                "ddpm",
+                "lcm",
+                "ipndm",
+                "ipndm_v",
+                "deis",
+                "cfgpp_ud10_ab",
+                "res_multistep",
+                "res_multistep_cfg_pp",
+                "res_multistep_ancestral",
+                "res_multistep_ancestral_cfg_pp",
+                "gradient_estimation",
+                "gradient_estimation_cfg_pp",
+                "er_sde",
+                "seeds_2",
+                "seeds_3",
+                "sa_solver",
+                "sa_solver_pece",
+                "ddim",
+                "uni_pc",
+                "uni_pc_bh2"
+              ]
+            ],
+            "scheduler": [
+              [
+                "simple",
+                "sgm_uniform",
+                "karras",
+                "exponential",
+                "ddim_uniform",
+                "beta",
+                "normal",
+                "linear_quadratic",
+                "kl_optimal"
+              ]
+            ]
+          }
+        },
+        "input_order": {
+          "required": [
+            "steps_total",
+            "refiner_step",
+            "cfg",
+            "sampler_name",
+            "scheduler"
+          ]
+        },
+        "is_input_list": false,
+        "output": [
+          "INT",
+          "INT",
+          "FLOAT",
+          [
+            "euler",
+            "euler_cfg_pp",
+            "euler_ancestral",
+            "euler_ancestral_cfg_pp",
+            "heun",
+            "heunpp2",
+            "exp_heun_2_x0",
+            "exp_heun_2_x0_sde",
+            "dpm_2",
+            "dpm_2_ancestral",
+            "lms",
+            "dpm_fast",
+            "dpm_adaptive",
+            "dpmpp_2s_ancestral",
+            "dpmpp_2s_ancestral_cfg_pp",
+            "dpmpp_sde",
+            "dpmpp_sde_gpu",
+            "dpmpp_2m",
+            "dpmpp_2m_cfg_pp",
+            "dpmpp_2m_sde",
+            "dpmpp_2m_sde_gpu",
+            "dpmpp_2m_sde_heun",
+            "dpmpp_2m_sde_heun_gpu",
+            "dpmpp_3m_sde",
+            "dpmpp_3m_sde_gpu",
+            "ddpm",
+            "lcm",
+            "ipndm",
+            "ipndm_v",
+            "deis",
+            "cfgpp_ud10_ab",
+            "res_multistep",
+            "res_multistep_cfg_pp",
+            "res_multistep_ancestral",
+            "res_multistep_ancestral_cfg_pp",
+            "gradient_estimation",
+            "gradient_estimation_cfg_pp",
+            "er_sde",
+            "seeds_2",
+            "seeds_3",
+            "sa_solver",
+            "sa_solver_pece",
+            "ddim",
+            "uni_pc",
+            "uni_pc_bh2"
+          ],
+          [
+            "simple",
+            "sgm_uniform",
+            "karras",
+            "exponential",
+            "ddim_uniform",
+            "beta",
+            "normal",
+            "linear_quadratic",
+            "kl_optimal"
+          ]
+        ],
+        "output_is_list": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "output_name": [
+          "STEPS",
+          "REFINER_STEP",
+          "CFG",
+          "SAMPLER",
+          "SCHEDULER"
+        ],
+        "name": "KSampler Config (rgthree)",
+        "display_name": "KSampler Config (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Lora Loader Stack (rgthree)",
+      "name": "Lora Loader Stack (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {
+            "model": [
+              "MODEL"
+            ],
+            "clip": [
+              "CLIP"
+            ],
+            "lora_01": [
+              [
+                "None"
+              ]
+            ],
+            "strength_01": [
+              "FLOAT",
+              {
+                "default": 1.0,
+                "min": -10.0,
+                "max": 10.0,
+                "step": 0.01
+              }
+            ],
+            "lora_02": [
+              [
+                "None"
+              ]
+            ],
+            "strength_02": [
+              "FLOAT",
+              {
+                "default": 1.0,
+                "min": -10.0,
+                "max": 10.0,
+                "step": 0.01
+              }
+            ],
+            "lora_03": [
+              [
+                "None"
+              ]
+            ],
+            "strength_03": [
+              "FLOAT",
+              {
+                "default": 1.0,
+                "min": -10.0,
+                "max": 10.0,
+                "step": 0.01
+              }
+            ],
+            "lora_04": [
+              [
+                "None"
+              ]
+            ],
+            "strength_04": [
+              "FLOAT",
+              {
+                "default": 1.0,
+                "min": -10.0,
+                "max": 10.0,
+                "step": 0.01
+              }
+            ]
+          }
+        },
+        "input_order": {
+          "required": [
+            "model",
+            "clip",
+            "lora_01",
+            "strength_01",
+            "lora_02",
+            "strength_02",
+            "lora_03",
+            "strength_03",
+            "lora_04",
+            "strength_04"
+          ]
+        },
+        "is_input_list": false,
+        "output": [
+          "MODEL",
+          "CLIP"
+        ],
+        "output_is_list": [
+          false,
+          false
+        ],
+        "output_name": [
+          "MODEL",
+          "CLIP"
+        ],
+        "name": "Lora Loader Stack (rgthree)",
+        "display_name": "Lora Loader Stack (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Power Lora Loader (rgthree)",
+      "name": "Power Lora Loader (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {},
+          "optional": {
+            "model": [
+              "MODEL"
+            ],
+            "clip": [
+              "CLIP"
+            ]
+          },
+          "hidden": {}
+        },
+        "input_order": {
+          "required": [],
+          "optional": [
+            "model",
+            "clip"
+          ],
+          "hidden": []
+        },
+        "is_input_list": false,
+        "output": [
+          "MODEL",
+          "CLIP"
+        ],
+        "output_is_list": [
+          false,
+          false
+        ],
+        "output_name": [
+          "MODEL",
+          "CLIP"
+        ],
+        "name": "Power Lora Loader (rgthree)",
+        "display_name": "Power Lora Loader (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Power Primitive (rgthree)",
+      "name": "Power Primitive (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {},
+          "optional": {}
+        },
+        "input_order": {
+          "required": [],
+          "optional": []
+        },
+        "is_input_list": false,
+        "output": [
+          "*"
+        ],
+        "output_is_list": [
+          false
+        ],
+        "output_name": [
+          "*"
+        ],
+        "name": "Power Primitive (rgthree)",
+        "display_name": "Power Primitive (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Power Prompt (rgthree)",
+      "name": "Power Prompt (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {
+            "prompt": [
+              "STRING",
+              {
+                "multiline": true,
+                "dynamicPrompts": true
+              }
+            ]
+          },
+          "optional": {
+            "opt_model": [
+              "MODEL"
+            ],
+            "opt_clip": [
+              "CLIP"
+            ],
+            "insert_lora": [
+              [
+                "CHOOSE",
+                "DISABLE LORAS"
+              ]
+            ],
+            "insert_embedding": [
+              [
+                "CHOOSE"
+              ]
+            ],
+            "insert_saved": [
+              [
+                "CHOOSE"
+              ]
+            ]
+          },
+          "hidden": {
+            "values_insert_saved": [
+              [
+                "CHOOSE"
+              ]
+            ]
+          }
+        },
+        "input_order": {
+          "required": [
+            "prompt"
+          ],
+          "optional": [
+            "opt_model",
+            "opt_clip",
+            "insert_lora",
+            "insert_embedding",
+            "insert_saved"
+          ],
+          "hidden": [
+            "values_insert_saved"
+          ]
+        },
+        "is_input_list": false,
+        "output": [
+          "CONDITIONING",
+          "MODEL",
+          "CLIP",
+          "STRING"
+        ],
+        "output_is_list": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "output_name": [
+          "CONDITIONING",
+          "MODEL",
+          "CLIP",
+          "TEXT"
+        ],
+        "name": "Power Prompt (rgthree)",
+        "display_name": "Power Prompt (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Power Prompt - Simple (rgthree)",
+      "name": "Power Prompt - Simple (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {
+            "prompt": [
+              "STRING",
+              {
+                "multiline": true,
+                "dynamicPrompts": true
+              }
+            ]
+          },
+          "optional": {
+            "opt_clip": [
+              "CLIP"
+            ],
+            "insert_embedding": [
+              [
+                "CHOOSE"
+              ]
+            ],
+            "insert_saved": [
+              [
+                "CHOOSE"
+              ]
+            ]
+          },
+          "hidden": {
+            "values_insert_saved": [
+              [
+                "CHOOSE"
+              ]
+            ]
+          }
+        },
+        "input_order": {
+          "required": [
+            "prompt"
+          ],
+          "optional": [
+            "opt_clip",
+            "insert_embedding",
+            "insert_saved"
+          ],
+          "hidden": [
+            "values_insert_saved"
+          ]
+        },
+        "is_input_list": false,
+        "output": [
+          "CONDITIONING",
+          "STRING"
+        ],
+        "output_is_list": [
+          false,
+          false
+        ],
+        "output_name": [
+          "CONDITIONING",
+          "TEXT"
+        ],
+        "name": "Power Prompt - Simple (rgthree)",
+        "display_name": "Power Prompt - Simple (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Power Puter (rgthree)",
+      "name": "Power Puter (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {},
+          "optional": {},
+          "hidden": {
+            "unique_id": "UNIQUE_ID",
+            "extra_pnginfo": "EXTRA_PNGINFO",
+            "prompt": "PROMPT",
+            "dynprompt": "DYNPROMPT"
+          }
+        },
+        "input_order": {
+          "required": [],
+          "optional": [],
+          "hidden": [
+            "unique_id",
+            "extra_pnginfo",
+            "prompt",
+            "dynprompt"
+          ]
+        },
+        "is_input_list": false,
+        "output": [
+          "*"
+        ],
+        "output_is_list": [
+          false
+        ],
+        "output_name": [
+          "*"
+        ],
+        "name": "Power Puter (rgthree)",
+        "display_name": "Power Puter (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "SDXL Empty Latent Image (rgthree)",
+      "name": "SDXL Empty Latent Image (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {
+            "dimensions": [
+              [
+                "1536 x 640   (landscape)",
+                "1344 x 768   (landscape)",
+                "1216 x 832   (landscape)",
+                "1152 x 896   (landscape)",
+                "1024 x 1024  (square)",
+                " 896 x 1152  (portrait)",
+                " 832 x 1216  (portrait)",
+                " 768 x 1344  (portrait)",
+                " 640 x 1536  (portrait)"
+              ],
+              {
+                "default": "1024 x 1024  (square)"
+              }
+            ],
+            "clip_scale": [
+              "FLOAT",
+              {
+                "default": 2.0,
+                "min": 1.0,
+                "max": 10.0,
+                "step": 0.5
+              }
+            ],
+            "batch_size": [
+              "INT",
+              {
+                "default": 1,
+                "min": 1,
+                "max": 64
+              }
+            ]
+          }
+        },
+        "input_order": {
+          "required": [
+            "dimensions",
+            "clip_scale",
+            "batch_size"
+          ]
+        },
+        "is_input_list": false,
+        "output": [
+          "LATENT",
+          "INT",
+          "INT"
+        ],
+        "output_is_list": [
+          false,
+          false,
+          false
+        ],
+        "output_name": [
+          "LATENT",
+          "CLIP_WIDTH",
+          "CLIP_HEIGHT"
+        ],
+        "name": "SDXL Empty Latent Image (rgthree)",
+        "display_name": "SDXL Empty Latent Image (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "SDXL Power Prompt - Positive (rgthree)",
+      "name": "SDXL Power Prompt - Positive (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {
+            "prompt_g": [
+              "STRING",
+              {
+                "multiline": true,
+                "dynamicPrompts": true
+              }
+            ],
+            "prompt_l": [
+              "STRING",
+              {
+                "multiline": true,
+                "dynamicPrompts": true
+              }
+            ]
+          },
+          "optional": {
+            "opt_model": [
+              "MODEL"
+            ],
+            "opt_clip": [
+              "CLIP"
+            ],
+            "opt_clip_width": [
+              "INT",
+              {
+                "forceInput": true,
+                "default": 1024.0,
+                "min": 0,
+                "max": 16384
+              }
+            ],
+            "opt_clip_height": [
+              "INT",
+              {
+                "forceInput": true,
+                "default": 1024.0,
+                "min": 0,
+                "max": 16384
+              }
+            ],
+            "insert_lora": [
+              [
+                "CHOOSE",
+                "DISABLE LORAS"
+              ]
+            ],
+            "insert_embedding": [
+              [
+                "CHOOSE"
+              ]
+            ],
+            "insert_saved": [
+              [
+                "CHOOSE"
+              ]
+            ],
+            "target_width": [
+              "INT",
+              {
+                "default": -1,
+                "min": -1,
+                "max": 16384
+              }
+            ],
+            "target_height": [
+              "INT",
+              {
+                "default": -1,
+                "min": -1,
+                "max": 16384
+              }
+            ],
+            "crop_width": [
+              "INT",
+              {
+                "default": -1,
+                "min": -1,
+                "max": 16384
+              }
+            ],
+            "crop_height": [
+              "INT",
+              {
+                "default": -1,
+                "min": -1,
+                "max": 16384
+              }
+            ]
+          },
+          "hidden": {
+            "values_insert_saved": [
+              [
+                "CHOOSE"
+              ]
+            ]
+          }
+        },
+        "input_order": {
+          "required": [
+            "prompt_g",
+            "prompt_l"
+          ],
+          "optional": [
+            "opt_model",
+            "opt_clip",
+            "opt_clip_width",
+            "opt_clip_height",
+            "insert_lora",
+            "insert_embedding",
+            "insert_saved",
+            "target_width",
+            "target_height",
+            "crop_width",
+            "crop_height"
+          ],
+          "hidden": [
+            "values_insert_saved"
+          ]
+        },
+        "is_input_list": false,
+        "output": [
+          "CONDITIONING",
+          "MODEL",
+          "CLIP",
+          "STRING",
+          "STRING"
+        ],
+        "output_is_list": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "output_name": [
+          "CONDITIONING",
+          "MODEL",
+          "CLIP",
+          "TEXT_G",
+          "TEXT_L"
+        ],
+        "name": "SDXL Power Prompt - Positive (rgthree)",
+        "display_name": "SDXL Power Prompt - Positive (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "SDXL Power Prompt - Simple / Negative (rgthree)",
+      "name": "SDXL Power Prompt - Simple / Negative (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {
+            "prompt_g": [
+              "STRING",
+              {
+                "multiline": true,
+                "dynamicPrompts": true
+              }
+            ],
+            "prompt_l": [
+              "STRING",
+              {
+                "multiline": true,
+                "dynamicPrompts": true
+              }
+            ]
+          },
+          "optional": {
+            "opt_clip": [
+              "CLIP"
+            ],
+            "opt_clip_width": [
+              "INT",
+              {
+                "forceInput": true,
+                "default": 1024.0,
+                "min": 0,
+                "max": 16384
+              }
+            ],
+            "opt_clip_height": [
+              "INT",
+              {
+                "forceInput": true,
+                "default": 1024.0,
+                "min": 0,
+                "max": 16384
+              }
+            ],
+            "insert_embedding": [
+              [
+                "CHOOSE"
+              ]
+            ],
+            "insert_saved": [
+              [
+                "CHOOSE"
+              ]
+            ],
+            "target_width": [
+              "INT",
+              {
+                "default": -1,
+                "min": -1,
+                "max": 16384
+              }
+            ],
+            "target_height": [
+              "INT",
+              {
+                "default": -1,
+                "min": -1,
+                "max": 16384
+              }
+            ],
+            "crop_width": [
+              "INT",
+              {
+                "default": -1,
+                "min": -1,
+                "max": 16384
+              }
+            ],
+            "crop_height": [
+              "INT",
+              {
+                "default": -1,
+                "min": -1,
+                "max": 16384
+              }
+            ]
+          },
+          "hidden": {
+            "values_insert_saved": [
+              [
+                "CHOOSE"
+              ]
+            ]
+          }
+        },
+        "input_order": {
+          "required": [
+            "prompt_g",
+            "prompt_l"
+          ],
+          "optional": [
+            "opt_clip",
+            "opt_clip_width",
+            "opt_clip_height",
+            "insert_embedding",
+            "insert_saved",
+            "target_width",
+            "target_height",
+            "crop_width",
+            "crop_height"
+          ],
+          "hidden": [
+            "values_insert_saved"
+          ]
+        },
+        "is_input_list": false,
+        "output": [
+          "CONDITIONING",
+          "STRING",
+          "STRING"
+        ],
+        "output_is_list": [
+          false,
+          false,
+          false
+        ],
+        "output_name": [
+          "CONDITIONING",
+          "TEXT_G",
+          "TEXT_L"
+        ],
+        "name": "SDXL Power Prompt - Simple / Negative (rgthree)",
+        "display_name": "SDXL Power Prompt - Simple / Negative (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    },
+    {
+      "id": "Seed (rgthree)",
+      "name": "Seed (rgthree)",
+      "category": "rgthree",
+      "schema": {
+        "input": {
+          "required": {
+            "seed": [
+              "INT",
+              {
+                "default": 0,
+                "min": -1125899906842624,
+                "max": 1125899906842624
+              }
+            ]
+          },
+          "hidden": {
+            "prompt": "PROMPT",
+            "extra_pnginfo": "EXTRA_PNGINFO",
+            "unique_id": "UNIQUE_ID"
+          }
+        },
+        "input_order": {
+          "required": [
+            "seed"
+          ],
+          "hidden": [
+            "prompt",
+            "extra_pnginfo",
+            "unique_id"
+          ]
+        },
+        "is_input_list": false,
+        "output": [
+          "INT"
+        ],
+        "output_is_list": [
+          false
+        ],
+        "output_name": [
+          "SEED"
+        ],
+        "name": "Seed (rgthree)",
+        "display_name": "Seed (rgthree)",
+        "description": "",
+        "python_module": "custom_nodes.rgthree-comfy-offline",
+        "category": "rgthree",
+        "output_node": false,
+        "has_intermediate_output": false,
+        "search_aliases": []
+      }
+    }
+  ]
+}
