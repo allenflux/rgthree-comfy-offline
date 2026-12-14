@@ -1,3 +1,72 @@
+# rgthree comfy
+
+通过 Context 集中传递模型和采样条件，用开关与合并节点管理多条分支。配合 LoRA 堆栈、尺寸检查和图像对比工具，可直接在画布上检查不同分支的结果。
+
+[节点索引](#catalog)　·　[示例工作流 ↗](https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/125-inset-crop.json)　·　[打包说明](PACKAGING.md)　·　[许可协议](LICENSE)　·　[原版说明](#original)
+
+## 使用示例
+
+```mermaid
+flowchart LR
+    A["汇集模型和采样条件"] --> B["建立两条参数分支"] --> C["分别采样并解码"] --> D["在画布对比图像"]
+    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
+    style B fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
+    style C fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
+    style D fill:#ccfbf1,stroke:#0d9488,color:#134e4a
+```
+
+## 安装与定位
+
+接口参考版本 **1.0.2**　·　**24** 个节点　·　部署基线 **Linux x86_64 / Python 3.12 / ComfyUI 0.48.1**
+
+在已配置对应 Registry 的 ComfyUI 环境中，使用以下命令安装指定版本。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
+
+```bash
+comfy node install rgthree-comfy-offline@1.0.2 --mode local --no-deps --exit-on-fail
+```
+
+重启 ComfyUI 后，在画布上双击并搜索 **Any Switch (rgthree)**。导入 API 工作流时，用下表中的 `class_type` 核对节点标识。
+
+<a name="catalog"></a>
+
+## 节点索引
+
+点击节点名查看接线图。蓝色表示必填项，橙色表示可选项，绿色表示输出。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
+
+| 节点接线图 | 工作流 class_type | 必填 / 可选 | 输出类型 |
+|:---|:---|---:|:---|
+| [Any Switch (rgthree)](docs-cn/ports-01.md#node-1) | `Any Switch (rgthree)` | 0 / 0 | `*` |
+| [Context (rgthree)](docs-cn/ports-01.md#node-2) | `Context (rgthree)` | 0 / 9 | `RGTHREE_CONTEXT` · `MODEL` · `CLIP` … |
+| [Context Big (rgthree)](docs-cn/ports-01.md#node-3) | `Context Big (rgthree)` | 0 / 23 | `RGTHREE_CONTEXT` · `MODEL` · `CLIP` … |
+| [Context Merge (rgthree)](docs-cn/ports-01.md#node-4) | `Context Merge (rgthree)` | 0 / 0 | `RGTHREE_CONTEXT` · `MODEL` · `CLIP` … |
+| [Context Merge Big (rgthree)](docs-cn/ports-01.md#node-5) | `Context Merge Big (rgthree)` | 0 / 0 | `RGTHREE_CONTEXT` · `MODEL` · `CLIP` … |
+| [Context Switch (rgthree)](docs-cn/ports-01.md#node-6) | `Context Switch (rgthree)` | 0 / 0 | `RGTHREE_CONTEXT` · `MODEL` · `CLIP` … |
+| [Context Switch Big (rgthree)](docs-cn/ports-01.md#node-7) | `Context Switch Big (rgthree)` | 0 / 0 | `RGTHREE_CONTEXT` · `MODEL` · `CLIP` … |
+| [Display Any (rgthree)](docs-cn/ports-01.md#node-8) | `Display Any (rgthree)` | 1 / 0 | 执行终点 |
+| [Display Int (rgthree)](docs-cn/ports-01.md#node-9) | `Display Int (rgthree)` | 1 / 0 | 执行终点 |
+| [Image Comparer (rgthree)](docs-cn/ports-01.md#node-10) | `Image Comparer (rgthree)` | 0 / 2 | `IMAGE` |
+| [Image Inset Crop (rgthree)](docs-cn/ports-02.md#node-11) | `Image Inset Crop (rgthree)` | 6 / 0 | `IMAGE` |
+| [Image or Latent Size (rgthree)](docs-cn/ports-02.md#node-12) | `Image or Latent Size (rgthree)` | 0 / 0 | `INT` |
+| [Image Resize (rgthree)](docs-cn/ports-02.md#node-13) | `Image Resize (rgthree)` | 6 / 0 | `IMAGE` · `INT` |
+| [KSampler Config (rgthree)](docs-cn/ports-02.md#node-14) | `KSampler Config (rgthree)` | 5 / 0 | `INT` · `FLOAT` · `COMBO` |
+| [Lora Loader Stack (rgthree)](docs-cn/ports-02.md#node-15) | `Lora Loader Stack (rgthree)` | 10 / 0 | `MODEL` · `CLIP` |
+| [Power Lora Loader (rgthree)](docs-cn/ports-02.md#node-16) | `Power Lora Loader (rgthree)` | 0 / 2 | `MODEL` · `CLIP` |
+| [Power Primitive (rgthree)](docs-cn/ports-02.md#node-17) | `Power Primitive (rgthree)` | 0 / 0 | `*` |
+| [Power Prompt (rgthree)](docs-cn/ports-02.md#node-18) | `Power Prompt (rgthree)` | 1 / 5 | `CONDITIONING` · `MODEL` · `CLIP` … |
+| [Power Prompt - Simple (rgthree)](docs-cn/ports-02.md#node-19) | `Power Prompt - Simple (rgthree)` | 1 / 3 | `CONDITIONING` · `STRING` |
+| [Power Puter (rgthree)](docs-cn/ports-02.md#node-20) | `Power Puter (rgthree)` | 0 / 0 | `*` |
+| [SDXL Empty Latent Image (rgthree)](docs-cn/ports-03.md#node-21) | `SDXL Empty Latent Image (rgthree)` | 3 / 0 | `LATENT` · `INT` |
+| [SDXL Power Prompt - Positive (rgthree)](docs-cn/ports-03.md#node-22) | `SDXL Power Prompt - Positive (rgthree)` | 2 / 11 | `CONDITIONING` · `MODEL` · `CLIP` … |
+| [SDXL Power Prompt - Simple / Negative (rgthree)](docs-cn/ports-03.md#node-23) | `SDXL Power Prompt - Simple / Negative (rgthree)` | 2 / 9 | `CONDITIONING` · `STRING` |
+| [Seed (rgthree)](docs-cn/ports-03.md#node-24) | `Seed (rgthree)` | 1 / 0 | `INT` |
+
+<a name="original"></a>
+
+## 原版说明
+
+<details>
+<summary>展开查看原有文档、来源与版本说明</summary>
+
 # rgthree's ComfyUI Nodes (Offline & OOM-Guarded)
 
 Maintained offline fork of [rgthree/rgthree-comfy](https://github.com/rgthree/rgthree-comfy) (MIT License), hardened for offline ComfyUI deployments, lightweight startup, and preflight RAM/VRAM OOM prevention.
@@ -24,3 +93,6 @@ Maintained offline fork of [rgthree/rgthree-comfy](https://github.com/rgthree/rg
 
 Upstream project: [rgthree/rgthree-comfy](https://github.com/rgthree/rgthree-comfy) (upstream commit `449c58fcdd61`, MIT License).  
 See [LICENSE](./LICENSE) and [PACKAGING.md](./PACKAGING.md).
+
+
+</details>
