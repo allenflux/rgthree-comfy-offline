@@ -1,25 +1,20 @@
-# rgthree comfy
+<h1 align="center"><img width="100%" src="docs-cn/art/header.svg" alt="rgthree-comfy · 在画布上切换采样分支并对比结果"></h1>
+
+<p align="center"><a href="#catalog"><img src="docs-cn/art/catalog.svg" alt="节点索引" width="144"></a>　<a href="#install"><img src="docs-cn/art/setup.svg" alt="安装指南" width="144"></a>　<a href="https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/125-inset-crop.json"><img src="docs-cn/art/example.svg" alt="示例工作流" width="144"></a></p>
 
 通过 Context 集中传递模型和采样条件，用开关与合并节点管理多条分支。配合 LoRA 堆栈、尺寸检查和图像对比工具，可直接在画布上检查不同分支的结果。
 
-[节点索引](#catalog)　·　[示例工作流 ↗](https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/125-inset-crop.json)　·　[打包说明](PACKAGING.md)　·　[许可协议](LICENSE)　·　[原版说明](#original)
-
 ## 使用示例
 
-```mermaid
-flowchart LR
-    A["汇集模型和采样条件"] --> B["建立两条参数分支"] --> C["分别采样并解码"] --> D["在画布对比图像"]
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style C fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style D fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![汇集模型和采样条件 → 建立两条参数分支 → 分别采样并解码 → 在画布对比图像](docs-cn/art/workflow.svg)
+
+<a name="install"></a>
 
 ## 安装与定位
 
 接口参考版本 **1.0.2**　·　**24** 个节点　·　部署基线 **Linux x86_64 / Python 3.12 / ComfyUI 0.48.1**
 
-在已配置对应 Registry 的 ComfyUI 环境中，使用以下命令安装指定版本。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
+配置好对应的 Registry 后，执行以下命令。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
 
 ```bash
 comfy node install rgthree-comfy-offline@1.0.2 --mode local --no-deps --exit-on-fail
@@ -31,7 +26,7 @@ comfy node install rgthree-comfy-offline@1.0.2 --mode local --no-deps --exit-on-
 
 ## 节点索引
 
-点击节点名查看接线图。蓝色表示必填项，橙色表示可选项，绿色表示输出。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
+点击节点名查看接线图。实线表示必填输入或输出，虚线表示可选输入。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
 
 | 节点接线图 | 工作流 class_type | 必填 / 可选 | 输出类型 |
 |:---|:---|---:|:---|
@@ -59,6 +54,10 @@ comfy node install rgthree-comfy-offline@1.0.2 --mode local --no-deps --exit-on-
 | [SDXL Power Prompt - Positive (rgthree)](docs-cn/ports-03.md#node-22) | `SDXL Power Prompt - Positive (rgthree)` | 2 / 11 | `CONDITIONING` · `MODEL` · `CLIP` … |
 | [SDXL Power Prompt - Simple / Negative (rgthree)](docs-cn/ports-03.md#node-23) | `SDXL Power Prompt - Simple / Negative (rgthree)` | 2 / 9 | `CONDITIONING` · `STRING` |
 | [Seed (rgthree)](docs-cn/ports-03.md#node-24) | `Seed (rgthree)` | 1 / 0 | `INT` |
+
+## 参考资料
+
+[打包说明](PACKAGING.md)　 / 　[许可协议](LICENSE)　 / 　[原版说明](#original)
 
 <a name="original"></a>
 

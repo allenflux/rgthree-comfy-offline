@@ -21,13 +21,7 @@
 
 工作流标识 `Any Switch (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Any Switch (rgthree)"]
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Any Switch (rgthree) · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -39,15 +33,7 @@ flowchart LR
 
 工作流标识 `Context (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Context (rgthree)"]
-    B["base_ctx · RGTHREE_CONTEXT<br/>model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["CONTEXT · RGTHREE_CONTEXT<br/>MODEL<br/>CLIP<br/>VAE<br/>另有 5 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Context (rgthree) · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -76,15 +62,7 @@ flowchart LR
 
 工作流标识 `Context Big (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Context Big (rgthree)"]
-    B["base_ctx · RGTHREE_CONTEXT<br/>model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>另有 19 项"] -->|可选| N
-    N -->|输出| Z["CONTEXT · RGTHREE_CONTEXT<br/>MODEL<br/>CLIP<br/>VAE<br/>另有 19 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Context Big (rgthree) · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -141,13 +119,7 @@ flowchart LR
 
 工作流标识 `Context Merge (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Context Merge (rgthree)"]
-    N -->|输出| Z["CONTEXT · RGTHREE_CONTEXT<br/>MODEL<br/>CLIP<br/>VAE<br/>另有 5 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Context Merge (rgthree) · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -167,13 +139,7 @@ flowchart LR
 
 工作流标识 `Context Merge Big (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Context Merge Big (rgthree)"]
-    N -->|输出| Z["CONTEXT · RGTHREE_CONTEXT<br/>MODEL<br/>CLIP<br/>VAE<br/>另有 19 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Context Merge Big (rgthree) · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -207,13 +173,7 @@ flowchart LR
 
 工作流标识 `Context Switch (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Context Switch (rgthree)"]
-    N -->|输出| Z["CONTEXT · RGTHREE_CONTEXT<br/>MODEL<br/>CLIP<br/>VAE<br/>另有 5 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Context Switch (rgthree) · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -233,13 +193,7 @@ flowchart LR
 
 工作流标识 `Context Switch Big (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Context Switch Big (rgthree)"]
-    N -->|输出| Z["CONTEXT · RGTHREE_CONTEXT<br/>MODEL<br/>CLIP<br/>VAE<br/>另有 19 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Context Switch Big (rgthree) · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -273,15 +227,7 @@ flowchart LR
 
 工作流标识 `Display Any (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Display Any (rgthree)"]
-    A["source · *"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Display Any (rgthree) · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -295,15 +241,7 @@ flowchart LR
 
 工作流标识 `Display Int (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Display Int (rgthree)"]
-    A["input · INT"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Display Int (rgthree) · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -317,15 +255,7 @@ flowchart LR
 
 工作流标识 `Image Comparer (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Image Comparer (rgthree)"]
-    B["image_a · IMAGE<br/>image_b · IMAGE"] -->|可选| N
-    N -->|输出| Z["images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Comparer (rgthree) · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

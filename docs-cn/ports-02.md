@@ -21,15 +21,7 @@
 
 工作流标识 `Image Inset Crop (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Image Inset Crop (rgthree)"]
-    A["image · IMAGE<br/>measurement · COMBO<br/>left · INT<br/>right · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Inset Crop (rgthree) · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -47,13 +39,7 @@ flowchart LR
 
 工作流标识 `Image or Latent Size (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Image or Latent Size (rgthree)"]
-    N -->|输出| Z["WIDTH · INT<br/>HEIGHT · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image or Latent Size (rgthree) · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -66,15 +52,7 @@ flowchart LR
 
 工作流标识 `Image Resize (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Image Resize (rgthree)"]
-    A["image · IMAGE<br/>measurement · COMBO<br/>width · INT<br/>height · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>WIDTH · INT<br/>HEIGHT · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Resize (rgthree) · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -94,15 +72,7 @@ flowchart LR
 
 工作流标识 `KSampler Config (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["KSampler Config (rgthree)"]
-    A["steps_total · INT<br/>refiner_step · INT<br/>cfg · FLOAT<br/>sampler_name · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["STEPS · INT<br/>REFINER_STEP · INT<br/>CFG · FLOAT<br/>SAMPLER · COMBO<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![KSampler Config (rgthree) · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -123,15 +93,7 @@ flowchart LR
 
 工作流标识 `Lora Loader Stack (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Lora Loader Stack (rgthree)"]
-    A["model · MODEL<br/>clip · CLIP<br/>lora_01 · COMBO<br/>strength_01 · FLOAT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Lora Loader Stack (rgthree) · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -154,15 +116,7 @@ flowchart LR
 
 工作流标识 `Power Lora Loader (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Power Lora Loader (rgthree)"]
-    B["model · MODEL<br/>clip · CLIP"] -->|可选| N
-    N -->|输出| Z["MODEL<br/>CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Power Lora Loader (rgthree) · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -177,13 +131,7 @@ flowchart LR
 
 工作流标识 `Power Primitive (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Power Primitive (rgthree)"]
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Power Primitive (rgthree) · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -195,17 +143,7 @@ flowchart LR
 
 工作流标识 `Power Prompt (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Power Prompt (rgthree)"]
-    A["prompt · STRING"] -->|必填| N
-    B["opt_model · MODEL<br/>opt_clip · CLIP<br/>insert_lora · COMBO<br/>insert_embedding · COMBO<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["CONDITIONING<br/>MODEL<br/>CLIP<br/>TEXT · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Power Prompt (rgthree) · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -226,17 +164,7 @@ flowchart LR
 
 工作流标识 `Power Prompt - Simple (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Power Prompt - Simple (rgthree)"]
-    A["prompt · STRING"] -->|必填| N
-    B["opt_clip · CLIP<br/>insert_embedding · COMBO<br/>insert_saved · COMBO"] -->|可选| N
-    N -->|输出| Z["CONDITIONING<br/>TEXT · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Power Prompt - Simple (rgthree) · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -253,13 +181,7 @@ flowchart LR
 
 工作流标识 `Power Puter (rgthree)`　·　菜单 `rgthree`
 
-```mermaid
-flowchart LR
-    N["Power Puter (rgthree)"]
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Power Puter (rgthree) · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
